@@ -1,0 +1,9 @@
+git init
+git config user.name "shariq khan "
+git config user.email "shairqkhan2005@gmail.com"
+
+git add .
+git commit -m "Complete Little Lemon capstone project"
+git branch -M main
+git remote add origin https://github.com/Shariq218/little-lemon-capstone
+git push -u origin main
